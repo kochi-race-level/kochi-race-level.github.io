@@ -41,7 +41,32 @@
           }
         }
       ],
-      "result": null
+      "result": {
+        "confirmedAt": "2026-11-29T06:43:04+09:00",
+        "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=12",
+        "horses": [
+          {
+            "rank": 1,
+            "n": 5,
+            "name": "リライトヒストリー",
+            "status": "ran",
+            "finish": 9,
+            "popularity": 6,
+            "win": 0,
+            "place": 0
+          },
+          {
+            "rank": 2,
+            "n": 1,
+            "name": "ドウフォルス",
+            "status": "ran",
+            "finish": 12,
+            "popularity": 7,
+            "win": 0,
+            "place": 0
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-29",
