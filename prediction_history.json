@@ -108,7 +108,32 @@
           }
         }
       ],
-      "result": null
+      "result": {
+        "confirmedAt": "2026-11-30T06:42:23+09:00",
+        "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=12",
+        "horses": [
+          {
+            "rank": 1,
+            "n": 4,
+            "name": "ブランカアンヘル",
+            "status": "ran",
+            "finish": 3,
+            "popularity": 8,
+            "win": 0,
+            "place": 290
+          },
+          {
+            "rank": 2,
+            "n": 2,
+            "name": "ノアプレスリー",
+            "status": "ran",
+            "finish": 5,
+            "popularity": 2,
+            "win": 0,
+            "place": 0
+          }
+        ]
+      }
     }
   ]
 }
