@@ -1,361 +1,652 @@
 {
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-05",
   "races": [
     {
-      "date": "2026-11-28",
+      "date": "2026-12-06",
       "r": 1,
-      "name": "2歳-3",
-      "count": 10,
+      "name": "C3-19",
+      "count": 11,
       "distance": 1300,
       "time": "14:55",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=1",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 2,
-      "name": "2歳-2",
-      "count": 11,
-      "distance": 1300,
-      "time": "15:30",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=2",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 3,
-      "name": "岡山県吉備の温羅特別 C1C2混合",
-      "count": 10,
-      "distance": 1600,
-      "time": "16:05",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=3",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 4,
-      "name": "C3-5",
-      "count": 8,
-      "distance": 1600,
-      "time": "16:35",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=4",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 5,
-      "name": "C3-4",
-      "count": 10,
-      "distance": 1600,
-      "time": "17:10",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=5",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 6,
-      "name": "C1-6",
-      "count": 9,
-      "distance": 1600,
-      "time": "17:45",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=6",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 7,
-      "name": "C1-5",
-      "count": 9,
-      "distance": 1600,
-      "time": "18:15",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=7",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 8,
-      "name": "C1-4",
-      "count": 11,
-      "distance": 1600,
-      "time": "18:45",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=8",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 9,
-      "name": "C2-3",
-      "count": 12,
-      "distance": 1400,
-      "time": "19:15",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=9",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 10,
-      "name": "C2-2",
-      "count": 12,
-      "distance": 1400,
-      "time": "19:45",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=10",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 11,
-      "name": "小雪特別 C2-1選抜馬",
-      "count": 12,
-      "distance": 1400,
-      "time": "20:20",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=11",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-28",
-      "r": 12,
-      "name": "ファイナルレース C2-6記者選抜",
-      "count": 12,
-      "distance": 1400,
-      "time": "20:50",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=12",
-      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F28&k_raceNo=12",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=1",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=1",
       "horses": [
         {
           "n": 1,
-          "name": "ドウフォルス"
+          "name": "ロイガヴェーグル"
         },
         {
           "n": 2,
-          "name": "ハバナローズ"
+          "name": "ヴァリアントマーチ"
         },
         {
           "n": 3,
-          "name": "フィティアンガ"
+          "name": "アカリボーイ"
         },
         {
           "n": 4,
-          "name": "ベルヴィオレット"
+          "name": "オリエンタルナイト"
         },
         {
           "n": 5,
-          "name": "リライトヒストリー"
+          "name": "ラクホマレ"
         },
         {
           "n": 6,
-          "name": "シシ"
+          "name": "ソルトダイヤモンド"
         },
         {
           "n": 7,
-          "name": "サノノゴールド"
+          "name": "ヴォーゲ"
         },
         {
           "n": 8,
-          "name": "ノースザワールド"
+          "name": "ソシテアイサレテ"
         },
         {
           "n": 9,
-          "name": "ハルノインパクト"
+          "name": "ショービット"
         },
         {
           "n": 10,
-          "name": "メンヒ"
+          "name": "ジーティーホクサイ"
         },
         {
           "n": 11,
-          "name": "ジョウショーボビー"
-        },
-        {
-          "n": 12,
-          "name": "トーケンクミー"
+          "name": "キンデアポチャン"
         }
       ]
     },
     {
-      "date": "2026-11-29",
-      "r": 1,
-      "name": "2歳新馬",
-      "count": 6,
-      "distance": 1300,
-      "time": "14:55",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=1",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "r": 2,
-      "name": "2歳-4",
-      "count": 12,
+      "name": "C3-18",
+      "count": 11,
       "distance": 1300,
       "time": "15:30",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=2",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 3,
-      "name": "C2C3混合",
-      "count": 12,
-      "distance": 1400,
-      "time": "16:10",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=3",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 4,
-      "name": "C2-5",
-      "count": 10,
-      "distance": 1400,
-      "time": "16:45",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=4",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 5,
-      "name": "C2-4",
-      "count": 11,
-      "distance": 1400,
-      "time": "17:20",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=5",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 6,
-      "name": "C3-3",
-      "count": 10,
-      "distance": 1600,
-      "time": "17:50",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=6",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 7,
-      "name": "鳥取食パラダイス畜産物特別 C3-2",
-      "count": 9,
-      "distance": 1600,
-      "time": "18:20",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=7",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 8,
-      "name": "タマムラサキ特別 C3-1選抜馬",
-      "count": 8,
-      "distance": 1600,
-      "time": "18:50",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=8",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 9,
-      "name": "C1-3",
-      "count": 11,
-      "distance": 1600,
-      "time": "19:20",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=9",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 10,
-      "name": "C1-2",
-      "count": 8,
-      "distance": 1600,
-      "time": "19:50",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=10",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 11,
-      "name": "浦戸湾特別 3歳以上C級以下",
-      "count": 12,
-      "distance": 1800,
-      "time": "20:20",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=11",
-      "source": "",
-      "horses": []
-    },
-    {
-      "date": "2026-11-29",
-      "r": 12,
-      "name": "ファイナルレース C3-6記者選抜",
-      "count": 11,
-      "distance": 1600,
-      "time": "20:50",
-      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F11%2F29&k_raceNo=12",
-      "source": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202611293129110212",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=2",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=2",
       "horses": [
         {
           "n": 1,
-          "name": "チークタイム"
+          "name": "カミイダイヤモンド"
         },
         {
           "n": 2,
-          "name": "ノアプレスリー"
+          "name": "クレレガール"
         },
         {
           "n": 3,
-          "name": "マツリダショパン"
+          "name": "タスクディライト"
         },
         {
           "n": 4,
-          "name": "ブランカアンヘル"
+          "name": "ロジルーラー"
         },
         {
           "n": 5,
-          "name": "アルデココ"
+          "name": "ブルジョア"
         },
         {
           "n": 6,
-          "name": "カズラポニアン"
+          "name": "ティアップシャイン"
         },
         {
           "n": 7,
-          "name": "ダノンルミエール"
+          "name": "ラブペイトー"
         },
         {
           "n": 8,
-          "name": "ヴィクトリーナイト"
+          "name": "ミッキーロビン"
         },
         {
           "n": 9,
-          "name": "ルナヴェローチェ"
+          "name": "ベンテンカグラ"
         },
         {
           "n": 10,
-          "name": "マイネルサンテ"
+          "name": "アーユーリアル"
         },
         {
           "n": 11,
-          "name": "サノノビスケッツ"
+          "name": "ウィギル"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 3,
+      "name": "C3-17",
+      "count": 10,
+      "distance": 1300,
+      "time": "16:05",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=3",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=3",
+      "horses": [
+        {
+          "n": 1,
+          "name": "ナチュラルスマイル"
+        },
+        {
+          "n": 2,
+          "name": "ソヴァージュ"
+        },
+        {
+          "n": 3,
+          "name": "スターアスコット"
+        },
+        {
+          "n": 4,
+          "name": "サンシャインビーチ"
+        },
+        {
+          "n": 5,
+          "name": "トーセンブレンダ"
+        },
+        {
+          "n": 6,
+          "name": "キーゴールド"
+        },
+        {
+          "n": 7,
+          "name": "ヴィルアヴァンセ"
+        },
+        {
+          "n": 8,
+          "name": "メイジョウエナジー"
+        },
+        {
+          "n": 9,
+          "name": "ジュンクロノシップ"
+        },
+        {
+          "n": 10,
+          "name": "トラジロウ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 4,
+      "name": "C3-16",
+      "count": 11,
+      "distance": 1300,
+      "time": "16:35",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=4",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=4",
+      "horses": [
+        {
+          "n": 1,
+          "name": "アラタマファルクス"
+        },
+        {
+          "n": 2,
+          "name": "プリティスーチャン"
+        },
+        {
+          "n": 3,
+          "name": "トーアウィリアム"
+        },
+        {
+          "n": 4,
+          "name": "ジョウショーレーヴ"
+        },
+        {
+          "n": 5,
+          "name": "スノープリンス"
+        },
+        {
+          "n": 6,
+          "name": "ミアソレイユ"
+        },
+        {
+          "n": 7,
+          "name": "デスピナ"
+        },
+        {
+          "n": 8,
+          "name": "カラバッシュ"
+        },
+        {
+          "n": 9,
+          "name": "ラヴィニアパーク"
+        },
+        {
+          "n": 10,
+          "name": "アンファンテリブル"
+        },
+        {
+          "n": 11,
+          "name": "カレンヒナタ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 5,
+      "name": "C3-15",
+      "count": 12,
+      "distance": 1300,
+      "time": "17:05",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=5",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=5",
+      "horses": [
+        {
+          "n": 1,
+          "name": "タッカー"
+        },
+        {
+          "n": 2,
+          "name": "ファーストシーン"
+        },
+        {
+          "n": 3,
+          "name": "ゼンノスタニング"
+        },
+        {
+          "n": 4,
+          "name": "エーデルクラフト"
+        },
+        {
+          "n": 5,
+          "name": "ナムラコハル"
+        },
+        {
+          "n": 6,
+          "name": "モズラストセール"
+        },
+        {
+          "n": 7,
+          "name": "カイトヴァイター"
+        },
+        {
+          "n": 8,
+          "name": "パウラメロディーア"
+        },
+        {
+          "n": 9,
+          "name": "ターニーロイヤル"
+        },
+        {
+          "n": 10,
+          "name": "リプレーザ"
+        },
+        {
+          "n": 11,
+          "name": "ベルベットアノ"
+        },
+        {
+          "n": 12,
+          "name": "ファイアプレイス"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 6,
+      "name": "C3-14",
+      "count": 11,
+      "distance": 1300,
+      "time": "17:40",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=6",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=6",
+      "horses": [
+        {
+          "n": 1,
+          "name": "ツイスティドシルク"
+        },
+        {
+          "n": 2,
+          "name": "キープインマインド"
+        },
+        {
+          "n": 3,
+          "name": "ジョーヴェスタ"
+        },
+        {
+          "n": 4,
+          "name": "ダノンアンドレ"
+        },
+        {
+          "n": 5,
+          "name": "メイショウユウゲン"
+        },
+        {
+          "n": 6,
+          "name": "ナイトスナイパー"
+        },
+        {
+          "n": 7,
+          "name": "オーケートムボーイ"
+        },
+        {
+          "n": 8,
+          "name": "クラールス"
+        },
+        {
+          "n": 9,
+          "name": "ソレユケカツコ"
+        },
+        {
+          "n": 10,
+          "name": "キヨスリョウマ"
+        },
+        {
+          "n": 11,
+          "name": "ベジョータ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 7,
+      "name": "奴草特別2歳2歳牝馬",
+      "count": 10,
+      "distance": 1300,
+      "time": "18:15",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=7",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=7",
+      "horses": [
+        {
+          "n": 1,
+          "name": "ダディダ"
+        },
+        {
+          "n": 2,
+          "name": "エスケーガーネット"
+        },
+        {
+          "n": 3,
+          "name": "ハルガキタ"
+        },
+        {
+          "n": 4,
+          "name": "スリーゴーイング"
+        },
+        {
+          "n": 5,
+          "name": "ナインスマイル"
+        },
+        {
+          "n": 6,
+          "name": "マカイエンセ"
+        },
+        {
+          "n": 7,
+          "name": "アントルシャ"
+        },
+        {
+          "n": 8,
+          "name": "イケイケシンシャ"
+        },
+        {
+          "n": 9,
+          "name": "ダイナヴェール"
+        },
+        {
+          "n": 10,
+          "name": "リワードローレン"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 8,
+      "name": "C3-13",
+      "count": 10,
+      "distance": 1300,
+      "time": "18:45",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=8",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=8",
+      "horses": [
+        {
+          "n": 1,
+          "name": "カジバノウマヂカラ"
+        },
+        {
+          "n": 2,
+          "name": "ブラストビート"
+        },
+        {
+          "n": 3,
+          "name": "エスケーブラッド"
+        },
+        {
+          "n": 4,
+          "name": "デルマタカチホ"
+        },
+        {
+          "n": 5,
+          "name": "スマイル"
+        },
+        {
+          "n": 6,
+          "name": "ワンダーミューズ"
+        },
+        {
+          "n": 7,
+          "name": "スリーキズナヒメ"
+        },
+        {
+          "n": 8,
+          "name": "ブレイシオン"
+        },
+        {
+          "n": 9,
+          "name": "スズカローズキング"
+        },
+        {
+          "n": 10,
+          "name": "ワイドアルバ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 9,
+      "name": "A-4",
+      "count": 8,
+      "distance": 1600,
+      "time": "19:20",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=9",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=9",
+      "horses": [
+        {
+          "n": 1,
+          "name": "リーチアディール"
+        },
+        {
+          "n": 2,
+          "name": "アースライザー"
+        },
+        {
+          "n": 3,
+          "name": "クスダマ"
+        },
+        {
+          "n": 4,
+          "name": "ストーミーデイ"
+        },
+        {
+          "n": 5,
+          "name": "サーブルミラージュ"
+        },
+        {
+          "n": 6,
+          "name": "ダノンダンサー",
+          "withdrawn": true
+        },
+        {
+          "n": 7,
+          "name": "エクセスリターン"
+        },
+        {
+          "n": 8,
+          "name": "スピードイエロー"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 10,
+      "name": "A-3",
+      "count": 9,
+      "distance": 1600,
+      "time": "19:50",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=10",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=10",
+      "horses": [
+        {
+          "n": 1,
+          "name": "スカイライト"
+        },
+        {
+          "n": 2,
+          "name": "ハナブサ"
+        },
+        {
+          "n": 3,
+          "name": "ミズワリヲクダサイ"
+        },
+        {
+          "n": 4,
+          "name": "ネオブレイブ"
+        },
+        {
+          "n": 5,
+          "name": "フユソウビ"
+        },
+        {
+          "n": 6,
+          "name": "ビステル"
+        },
+        {
+          "n": 7,
+          "name": "ゴーマックス"
+        },
+        {
+          "n": 8,
+          "name": "エナジーポコアポコ"
+        },
+        {
+          "n": 9,
+          "name": "ラプラス"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 11,
+      "name": "A-2",
+      "count": 11,
+      "distance": 1600,
+      "time": "20:20",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=11",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=11",
+      "horses": [
+        {
+          "n": 1,
+          "name": "コロンバージュ"
+        },
+        {
+          "n": 2,
+          "name": "ミシェラドラータ"
+        },
+        {
+          "n": 3,
+          "name": "ウインヴェルデ"
+        },
+        {
+          "n": 4,
+          "name": "ティアップエックス"
+        },
+        {
+          "n": 5,
+          "name": "グッドウッドガイ"
+        },
+        {
+          "n": 6,
+          "name": "サンライズグリット"
+        },
+        {
+          "n": 7,
+          "name": "グラティアスグー"
+        },
+        {
+          "n": 8,
+          "name": "マイネルシトラス"
+        },
+        {
+          "n": 9,
+          "name": "ニクソンテソーロ"
+        },
+        {
+          "n": 10,
+          "name": "ロードインファイト"
+        },
+        {
+          "n": 11,
+          "name": "ユメノホノオ"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "r": 12,
+      "name": "ファイナルレースC3-20記者選抜",
+      "count": 12,
+      "distance": 1300,
+      "time": "20:50",
+      "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=12",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=12",
+      "horses": [
+        {
+          "n": 1,
+          "name": "メイショウゴウケツ"
+        },
+        {
+          "n": 2,
+          "name": "エビスディアーナ"
+        },
+        {
+          "n": 3,
+          "name": "ベンガルボダイジュ"
+        },
+        {
+          "n": 4,
+          "name": "シデレウス"
+        },
+        {
+          "n": 5,
+          "name": "ヤマメナイト"
+        },
+        {
+          "n": 6,
+          "name": "コントリビュート"
+        },
+        {
+          "n": 7,
+          "name": "ペイシャダンシング"
+        },
+        {
+          "n": 8,
+          "name": "ユミッチラブ"
+        },
+        {
+          "n": 9,
+          "name": "ダノンオンザビート"
+        },
+        {
+          "n": 10,
+          "name": "ショウナンアンバー"
+        },
+        {
+          "n": 11,
+          "name": "ユイノナナフシギ"
+        },
+        {
+          "n": 12,
+          "name": "リュネヴィル"
         }
       ]
     }
