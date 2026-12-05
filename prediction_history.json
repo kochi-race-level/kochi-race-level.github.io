@@ -134,6 +134,482 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-06",
+      "r": 1,
+      "name": "C3-19",
+      "final": false,
+      "scheduled": "2026-12-06T14:55:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=1",
+      "entryCount": 11,
+      "matched": 7,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 2,
+          "name": "ヴァリアントマーチ",
+          "score": 4.5,
+          "evidence": {
+            "race": "2026-09-27_6",
+            "grade": "S",
+            "late": 6,
+            "front": 5,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 11,
+          "name": "キンデアポチャン",
+          "score": 4,
+          "evidence": {
+            "race": "2026-10-25_3",
+            "grade": "S",
+            "late": 8,
+            "front": 9,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 2,
+      "name": "C3-18",
+      "final": false,
+      "scheduled": "2026-12-06T15:30:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=2",
+      "entryCount": 11,
+      "matched": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 1,
+          "name": "カミイダイヤモンド",
+          "score": 7,
+          "evidence": {
+            "race": "2026-11-08_2",
+            "grade": "A",
+            "late": 3,
+            "front": 9,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 9,
+          "name": "ベンテンカグラ",
+          "score": 6.5,
+          "evidence": {
+            "race": "2026-09-27_2",
+            "grade": "S",
+            "late": 9,
+            "front": 1,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 3,
+      "name": "C3-17",
+      "final": false,
+      "scheduled": "2026-12-06T16:05:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=3",
+      "entryCount": 10,
+      "matched": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 9,
+          "name": "ジュンクロノシップ",
+          "score": 8,
+          "evidence": {
+            "race": "2026-11-08_1",
+            "grade": "A",
+            "late": 3,
+            "front": 3,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 1,
+          "name": "ナチュラルスマイル",
+          "score": 4.5,
+          "evidence": {
+            "race": "2026-10-11_4",
+            "grade": "S",
+            "late": 10,
+            "front": 10,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 4,
+      "name": "C3-16",
+      "final": false,
+      "scheduled": "2026-12-06T16:35:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=4",
+      "entryCount": 11,
+      "matched": 11,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 3,
+          "name": "トーアウィリアム",
+          "score": 8,
+          "evidence": {
+            "race": "2026-11-08_1",
+            "grade": "A",
+            "late": 2,
+            "front": 1,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 9,
+          "name": "ラヴィニアパーク",
+          "score": 7,
+          "evidence": {
+            "race": "2026-10-11_4",
+            "grade": "S",
+            "late": 1,
+            "front": 7,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 5,
+      "name": "C3-15",
+      "final": false,
+      "scheduled": "2026-12-06T17:05:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=5",
+      "entryCount": 12,
+      "matched": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 4,
+          "name": "エーデルクラフト",
+          "score": 10,
+          "evidence": {
+            "race": "2026-09-27_2",
+            "grade": "S",
+            "late": 2,
+            "front": 2,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 7,
+          "name": "カイトヴァイター",
+          "score": 5.5,
+          "evidence": {
+            "race": "2026-11-07_12",
+            "grade": "A",
+            "late": 5,
+            "front": 1,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 6,
+      "name": "C3-14",
+      "final": false,
+      "scheduled": "2026-12-06T17:40:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=6",
+      "entryCount": 11,
+      "matched": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 5,
+          "name": "メイショウユウゲン",
+          "score": 9,
+          "evidence": {
+            "race": "2026-11-08_4",
+            "grade": "A",
+            "late": 3,
+            "front": 2,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 3,
+          "name": "ジョーヴェスタ",
+          "score": 6,
+          "evidence": {
+            "race": "2026-10-11_1",
+            "grade": "A",
+            "late": 3,
+            "front": 4,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 7,
+      "name": "奴草特別2歳2歳牝馬",
+      "final": false,
+      "scheduled": "2026-12-06T18:15:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=7",
+      "entryCount": 10,
+      "matched": 10,
+      "picks": [],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 8,
+      "name": "C3-13",
+      "final": false,
+      "scheduled": "2026-12-06T18:45:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=8",
+      "entryCount": 10,
+      "matched": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 6,
+          "name": "ワンダーミューズ",
+          "score": 8.5,
+          "evidence": {
+            "race": "2026-09-13_1",
+            "grade": "A",
+            "late": 1,
+            "front": 1,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 7,
+          "name": "スリーキズナヒメ",
+          "score": 8,
+          "evidence": {
+            "race": "2026-10-25_3",
+            "grade": "S",
+            "late": 1,
+            "front": 10,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 9,
+      "name": "A-4",
+      "final": false,
+      "scheduled": "2026-12-06T19:20:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=9",
+      "entryCount": 8,
+      "matched": 7,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 4,
+          "name": "ストーミーデイ",
+          "score": 12,
+          "evidence": {
+            "race": "2026-10-24_11",
+            "grade": "A",
+            "late": 2,
+            "front": 4,
+            "strong": 3
+          }
+        },
+        {
+          "rank": 2,
+          "n": 8,
+          "name": "スピードイエロー",
+          "score": 11.5,
+          "evidence": {
+            "race": "2026-10-24_11",
+            "grade": "A",
+            "late": 2,
+            "front": 7,
+            "strong": 3
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 10,
+      "name": "A-3",
+      "final": false,
+      "scheduled": "2026-12-06T19:50:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=10",
+      "entryCount": 9,
+      "matched": 8,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 6,
+          "name": "ビステル",
+          "score": 7,
+          "evidence": {
+            "race": "2026-09-12_9",
+            "grade": "S",
+            "late": 3,
+            "front": 6,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 7,
+          "name": "ゴーマックス",
+          "score": 5,
+          "evidence": {
+            "race": "2026-06-20_11",
+            "grade": "保留",
+            "late": 2,
+            "front": 2,
+            "strong": 3
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 11,
+      "name": "A-2",
+      "final": false,
+      "scheduled": "2026-12-06T20:20:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=11",
+      "entryCount": 11,
+      "matched": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 1,
+          "name": "コロンバージュ",
+          "score": 6,
+          "evidence": {
+            "race": "2026-08-01_10",
+            "grade": "B",
+            "late": 1,
+            "front": 8,
+            "strong": 3
+          }
+        }
+      ],
+      "result": null
+    },
+    {
+      "date": "2026-12-06",
+      "r": 12,
+      "name": "ファイナルレースC3-20記者選抜",
+      "final": true,
+      "scheduled": "2026-12-06T20:50:00+09:00",
+      "lockedDate": "2026-12-05",
+      "lockedAt": "2026-12-05T12:13:09.692Z",
+      "model": "0.9",
+      "dataThrough": "2026-11-22",
+      "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=12",
+      "entryCount": 12,
+      "matched": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "n": 12,
+          "name": "リュネヴィル",
+          "score": 7,
+          "evidence": {
+            "race": "2026-09-27_2",
+            "grade": "S",
+            "late": 3,
+            "front": 7,
+            "strong": 0
+          }
+        },
+        {
+          "rank": 2,
+          "n": 3,
+          "name": "ベンガルボダイジュ",
+          "score": 6.5,
+          "evidence": {
+            "race": "2026-11-07_12",
+            "grade": "A",
+            "late": 1,
+            "front": 10,
+            "strong": 0
+          }
+        }
+      ],
+      "result": null
     }
   ]
 }
