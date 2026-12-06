@@ -176,7 +176,32 @@
           }
         }
       ],
-      "result": null
+      "result": {
+        "confirmedAt": "2026-12-06T20:45:22+09:00",
+        "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=1",
+        "horses": [
+          {
+            "rank": 1,
+            "n": 2,
+            "name": "ヴァリアントマーチ",
+            "status": "ran",
+            "finish": 3,
+            "popularity": 10,
+            "win": 0,
+            "place": 1220
+          },
+          {
+            "rank": 2,
+            "n": 11,
+            "name": "キンデアポチャン",
+            "status": "ran",
+            "finish": 8,
+            "popularity": 8,
+            "win": 0,
+            "place": 0
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-06",
@@ -219,7 +244,32 @@
           }
         }
       ],
-      "result": null
+      "result": {
+        "confirmedAt": "2026-12-06T20:45:22+09:00",
+        "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=2",
+        "horses": [
+          {
+            "rank": 1,
+            "n": 1,
+            "name": "カミイダイヤモンド",
+            "status": "ran",
+            "finish": 10,
+            "popularity": 7,
+            "win": 0,
+            "place": 0
+          },
+          {
+            "rank": 2,
+            "n": 9,
+            "name": "ベンテンカグラ",
+            "status": "ran",
+            "finish": 5,
+            "popularity": 4,
+            "win": 0,
+            "place": 0
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-06",
@@ -262,7 +312,32 @@
           }
         }
       ],
-      "result": null
+      "result": {
+        "confirmedAt": "2026-12-06T20:45:22+09:00",
+        "source": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=31&k_raceDate=2026%2F12%2F06&k_raceNo=3",
+        "horses": [
+          {
+            "rank": 1,
+            "n": 9,
+            "name": "ジュンクロノシップ",
+            "status": "ran",
+            "finish": 4,
+            "popularity": 2,
+            "win": 0,
+            "place": 0
+          },
+          {
+            "rank": 2,
+            "n": 1,
+            "name": "ナチュラルスマイル",
+            "status": "ran",
+            "finish": 7,
+            "popularity": 7,
+            "win": 0,
+            "place": 0
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-06",
